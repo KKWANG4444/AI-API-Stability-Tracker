@@ -19,6 +19,12 @@ AI快站已上架 `gpt-6.2-astra`、`gpt-6.2-sol`。[上架公告](https://www.a
 
 [查看当前模型与分组](https://www.aifast.hk/pricing?utm_source=github&utm_medium=repository&utm_campaign=gpt-6-2-launch&utm_content=AI-API-Stability-Tracker) · [接入步骤](https://kkwang4444.github.io/api-status/guide/) · [目录证据](https://kkwang4444.github.io/api-status/data/gpt-6-2.json)
 
+## Claude API 稳定性验收
+
+为 HK Claude API 记录高峰和低峰两个窗口，每次保留模型 ID、分组、网络、并发、完整响应和总耗时。对流式请求额外记录终止事件。把 HTTP 2xx 占比与完整任务通过率分别统计，并在各窗口保留样本量与 P95。
+
+[HK Claude 稳定性验收清单](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=model-check&utm_content=tracker-claude-zh#claude-api-stability)
+
 ## Gemini 4 Hydrogen / Carbon 接入更新（2026-11-17）
 
 HK [上架公告](https://www.aifast.hk/api/announcements)已发布 `gemini-4-hydrogen`（11 月 13 日）和 `gemini-4-carbon`（11 月 11 日）。2026-11-17 [公开目录](https://www.aifast.hk/api/pricing)均标记 `available=true`，声明 `gemini`、`openai` 端点类型；OpenAI-compatible Base URL 保持 `https://www.aifast.hk/v1`。

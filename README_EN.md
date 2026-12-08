@@ -16,6 +16,12 @@ AIFast has added `gpt-6.2-astra` and `gpt-6.2-sol`. The [launch announcement](ht
 
 [Check current models and groups](https://www.aifast.hk/pricing?utm_source=github&utm_medium=repository&utm_campaign=gpt-6-2-launch&utm_content=AI-API-Stability-Tracker) · [Setup guide](https://kkwang4444.github.io/api-status/guide/) · [Catalog evidence](https://kkwang4444.github.io/api-status/data/gpt-6-2.json)
 
+## Measure Claude API reliability
+
+Log separate peak and off-peak windows for the HK Claude API. Record model ID, group, network, concurrency, completion, and total latency for each request. Capture the terminal event for streams. Track HTTP 2xx responses and completed tasks separately, with sample size and P95 for each window.
+
+[HK Claude reliability checklist](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=model-check&utm_content=tracker-claude-en#claude-api-stability)
+
 ## Gemini 4 Hydrogen / Carbon setup update (2026-11-17)
 
 HK [announcements](https://www.aifast.hk/api/announcements) list `gemini-4-hydrogen` (November 13) and `gemini-4-carbon` (November 11). The [public catalog](https://www.aifast.hk/api/pricing), checked on 2026-11-17, marks both as `available=true` with `gemini` and `openai` endpoint types. OpenAI-compatible Base URL: `https://www.aifast.hk/v1`.
