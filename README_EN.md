@@ -18,6 +18,8 @@ AIFast has added `gpt-6.2-astra` and `gpt-6.2-sol`. The [launch announcement](ht
 
 ## Measure Claude API reliability
 
+Measure Claude Opus 5.6 and Sonnet 5.6 separately by exact ID (`claude-opus-5-6`, `claude-sonnet-5-6`). Hold the HK group, protocol and time window constant. Report complete responses, rate limits, interruptions and latency percentiles without mixing in 5.5 samples. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-tracker-en#claude-5-6)
+
 Log separate peak and off-peak windows for the HK Claude API. Record model ID, group, network, concurrency, completion, and total latency for each request. Capture the terminal event for streams. Track HTTP 2xx responses and completed tasks separately, with sample size and P95 for each window.
 
 [HK Claude reliability checklist](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=model-check&utm_content=tracker-claude-en#claude-api-stability)
