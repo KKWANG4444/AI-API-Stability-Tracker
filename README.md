@@ -21,6 +21,8 @@ AI快站已上架 `gpt-6.2-astra`、`gpt-6.2-sol`。[上架公告](https://www.a
 
 ## Claude API 稳定性验收
 
+对比 Claude Opus 5.6 和 Sonnet 5.6 的稳定性，按 `claude-opus-5-6`、`claude-sonnet-5-6` 分开采样，固定 HK 分组、协议和时段。分别报告完整响应数、限流数、断流数与延迟分位数；不要把 5.5 的样本合并进来。 [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-tracker-zh#claude-5-6)
+
 为 HK Claude API 记录高峰和低峰两个窗口，每次保留模型 ID、分组、网络、并发、完整响应和总耗时。对流式请求额外记录终止事件。把 HTTP 2xx 占比与完整任务通过率分别统计，并在各窗口保留样本量与 P95。
 
 [HK Claude 稳定性验收清单](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=model-check&utm_content=tracker-claude-zh#claude-api-stability)
