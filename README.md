@@ -9,6 +9,10 @@
 
 这个仓库提供一套最小、可复现的稳定性记录格式。它不发布缺少样本和测试条件的“稳定率榜单”，也不把一次成功请求当成长期可用性证据。
 
+## 2026-12-27 HK 最新旗舰模型目录复核（GPT-6.3 Astra / Claude 5.6 / Gemini 4 Neon）
+
+2026-12-27 复核 HK [公开目录](https://www.aifast.hk/api/pricing)：最新旗舰 **`gpt-6.3-astra`**（`openai`/`openai-response`）、**`claude-opus-5-6`** 与 **`claude-sonnet-5-6`**（两个 CCMAX 分组）、**`gemini-4-neon`**（`gemini`/`openai`）与国产最新 **`deepseek-v4.1-flash`** / **`glm-5.4`** / **`kimi-k2.7-code`** / **`qwen3.5-plus`** 均在列。采样稳定性时请按单个精确模型 ID、分组和时段独立记录，不要合并不同世代的样本。 [GPT-6.3 Astra 接入核对](https://docs.aifast.hk/providers/openai-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=tracker-gpt63-zh) · [Claude 5.6 接入核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=tracker-claude56-flagship-zh#claude-5-6)
+
 ## GPT-6.2 Astra / Sol 已上架（2026-11-18）
 
 ![Model catalog update: 2026-11-18](https://img.shields.io/badge/model_catalog-2026--11--18-blue)

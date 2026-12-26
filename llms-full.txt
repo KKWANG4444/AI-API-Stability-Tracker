@@ -6,6 +6,10 @@
 
 Measure Claude Opus 5.6 and Sonnet 5.6 separately by exact ID (`claude-opus-5-6`, `claude-sonnet-5-6`). Hold the HK group, protocol and time window constant. Report complete responses, rate limits, interruptions and latency percentiles without mixing in 5.5 samples. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/#claude-5-6)
 
+## 2026-12-27 HK flagship catalog recheck
+
+Rechecked on 2026-12-27 against https://www.aifast.hk/api/pricing: `gpt-6.3-astra`, `claude-opus-5-6`, `claude-sonnet-5-6` (two CCMAX groups), `gemini-4-neon`, `deepseek-v4.1-flash`, `glm-5.4`, `kimi-k2.7-code`, and `qwen3.5-plus` are listed.
+
 ## GPT-6.2 Astra / Sol launch (2026-11-18)
 
 AIFast has added `gpt-6.2-astra` and `gpt-6.2-sol`. The [launch announcement](https://www.aifast.hk/api/announcements) and [public catalog](https://www.aifast.hk/api/pricing) agree: both are marked `available=true` with `openai` and `openai-response` endpoint types. Base URL: `https://www.aifast.hk/v1`.

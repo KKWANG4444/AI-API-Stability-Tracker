@@ -6,6 +6,10 @@
 
 This repository defines a small, reproducible observation format. It does not publish rankings without samples and test conditions, and it does not treat one successful request as long-term reliability evidence.
 
+## 2026-12-27 HK flagship catalog recheck (GPT-6.3 Astra, Claude 5.6, Gemini 4 Neon)
+
+Rechecked against the HK [public catalog](https://www.aifast.hk/api/pricing) on 2026-12-27: **`gpt-6.3-astra`** (`openai`/`openai-response`), **`claude-opus-5-6`** and **`claude-sonnet-5-6`** (both in two CCMAX groups), **`gemini-4-neon`** (`gemini`/`openai`), and Chinese flagships **`deepseek-v4.1-flash`**, **`glm-5.4`**, **`kimi-k2.7-code`**, and **`qwen3.5-plus`** are listed. Sample each exact model ID, group, and time window separately without merging samples across generations. [GPT-6.3 Astra setup](https://docs.aifast.hk/en/providers/openai-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=tracker-gpt63-en) · [Claude 5.6 setup](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=tracker-claude56-flagship-en#claude-5-6)
+
 ## GPT-6.2 Astra / Sol launch (2026-11-18)
 
 ![Model catalog update: 2026-11-18](https://img.shields.io/badge/model_catalog-2026--11--18-blue)
